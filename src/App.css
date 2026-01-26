@@ -59,3 +59,136 @@
   align-items: center;
   flex-wrap: wrap;
 }
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.navigation ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.navigation ul li {
+  margin: 10px 0;
+}
+.navigation ul li a {
+  text-decoration: none;
+  color: blue;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  background-color: #000;
+  color: white;
+  transition: all 0.3s ease;
+}
+.navigation ul li a:hover {
+  background-color: blue;
+  color: white;
+}
+.todo-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.todo-app form {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.todo-app form input {
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+}
+.todo-app form button {
+  width: 100px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+  background-color: #000;
+  color: white;
+  transition: all 0.3s ease;
+}
+.todo-app form button:hover {
+  background-color: blue;
+  color: white;
+}
+.todo-app ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+}
+.todo-app ul li {
+  margin: 10px 0;
+}
+.user-list {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: 100%;
+}
+.user-list thead {
+  background-color: #000;
+  color: white;
+}
+.user-list thead th {
+  padding: 10px;
+  text-align: left;
+}
+.user-list tbody td {
+  padding: 10px;
+  text-align: left;
+}
+.user-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.user-form input {
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+}
+.user-form button {
+  width: 100px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+  background-color: #000;
+  color: white;
+  transition: all 0.3s ease;
+}
+.user-form button:hover {
+  background-color: blue;
+  color: white;
+}

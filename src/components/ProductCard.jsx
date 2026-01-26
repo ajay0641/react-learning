@@ -1,5 +1,5 @@
 import { products } from '../data/products';
-const ProductCard = ({ product }) => {
+const ProductCard = () => {
     return products.map((product) => (
         <div className="product-card" key={product.id} style={{backgroundColor: product.price > 1000 ? 'green' : 'blue', color: 'white'}}>
             <h4>{product.name}</h4>
